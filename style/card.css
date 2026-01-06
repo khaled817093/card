@@ -1,0 +1,59 @@
+body{
+    max-width: 1170px;
+    border-color: antiquewhite;
+    margin: 0 auto;
+    background-color: antiquewhite;
+
+
+}
+.head{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+
+.crad-section{
+    text-align: center;
+    width: 100%;
+
+}
+.crad-section h2{
+    
+    font-display: 1.24cm;
+    text-shadow: 10px 10px 10px rgba(9, 220, 41, 0.487);
+    border: 10px 10px 10px solid brown;
+    margin: 10px;
+    width: 100%;
+}
+
+
+
+.card {
+    width: 300px;
+    border:2px solid saddlebrown ;
+    border-radius: 10px;
+    padding: 12px;
+    box-shadow: 10px 10px 10px 10px rgba(0, 0, 0, 0.468);
+}
+.card img{
+    width: 100%;
+    border-radius: 15px;
+
+}
+.card:hover{
+    border-color: blueviolet;
+}
+.card h3{
+    font-size: 1cm;
+    font-weight: 700;
+}
+.card button{
+    background-color: rgba(127, 255, 212, 0.315);
+    padding: 10px 30px;
+    font-size: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+
+}
